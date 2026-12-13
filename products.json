@@ -1,0 +1,75 @@
+
+[
+  {
+    "id": 1,
+    "name": "Wireless Noise-Cancelling Headphones",
+    "category": "Electronics",
+    "price": 4999,
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80",
+    "description": "Over-ear Bluetooth headphones with active noise cancellation, 30-hour battery life, and deep bass."
+  },
+  {
+    "id": 2,
+    "name": "Smart Fitness Watch",
+    "category": "Electronics",
+    "price": 2799,
+    "rating": 4.4,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80",
+    "description": "Water-resistant smartwatch with heart-rate tracking, sleep monitor, and AMOLED display."
+  },
+  {
+    "id": 3,
+    "name": "Classic Cotton Casual Shirt",
+    "category": "Clothing",
+    "price": 1199,
+    "rating": 4.3,
+    "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=600&q=80",
+    "description": "Breathable 100% pure cotton slim-fit shirt suitable for everyday office and casual wear."
+  },
+  {
+    "id": 4,
+    "name": "Lightweight Running Sneakers",
+    "category": "Footwear",
+    "price": 2499,
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80",
+    "description": "Cushioned sole athletic running shoes designed for daily workouts and long-distance comfort."
+  },
+  {
+    "id": 5,
+    "name": "Minimalist Leather Backpack",
+    "category": "Accessories",
+    "price": 1899,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=600&q=80",
+    "description": "Durable water-repellent backpack with a padded 15.6-inch laptop compartment and organizer pockets."
+  },
+  {
+    "id": 6,
+    "name": "Mechanical Gaming Keyboard",
+    "category": "Electronics",
+    "price": 3499,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?auto=format&fit=crop&w=600&q=80",
+    "description": "Compact tactile mechanical keyboard with customizable RGB backlighting and detachable USB-C cable."
+  },
+  {
+    "id": 7,
+    "name": "Denim Everyday Jacket",
+    "category": "Clothing",
+    "price": 2199,
+    "rating": 4.4,
+    "image": "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?auto=format&fit=crop&w=600&q=80",
+    "description": "Classic washed denim jacket with button closure and twin chest pockets for all-season layering."
+  },
+  {
+    "id": 8,
+    "name": "Polarized Aviator Sunglasses",
+    "category": "Accessories",
+    "price": 899,
+    "rating": 4.2,
+    "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=600&q=80",
+    "description": "UV400 protected polarized lenses with lightweight metal frame for glare-free outdoor vision."
+  }
+]
